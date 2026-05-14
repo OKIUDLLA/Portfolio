@@ -82,9 +82,12 @@
   .card:hover{transform:translateY(-3px);box-shadow:0 16px 40px -16px rgba(10,10,10,.18);border-color:var(--grey-300)}
   .card.featured{grid-column:span 12}
   .card-media{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--grey-100)}
-  .card-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;transform:scale(.5);transform-origin:0 0;width:200%;height:200%}
-  .card-media .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0F6F5E 0%,#0A0A0A 100%);color:#fff;font-weight:800;font-size:42px;letter-spacing:-.02em}
+  .card-media .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0F6F5E 0%,#0A0A0A 100%);color:#fff;font-weight:800;font-size:42px;letter-spacing:-.02em;text-align:center;padding:24px}
   .card-media .placeholder.cream{background:linear-gradient(135deg,#F5EFE0 0%,#E8DFC8 100%);color:#0A0A0A}
+  .card-media .placeholder.brna{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%)}
+  .card-media .placeholder.reality{background:linear-gradient(135deg,#0F6F5E 0%,#0A4A40 50%,#063830 100%)}
+  .card-media .placeholder.film{background:linear-gradient(135deg,#2d1b3d 0%,#1a0e2e 100%)}
+  .card-media .placeholder small{display:block;font-size:14px;font-weight:500;opacity:.7;margin-top:8px;letter-spacing:0}
   .card-body{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}
   .card-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}
   .tag{font-size:12px;font-weight:600;color:var(--grey-700);background:var(--grey-100);padding:5px 10px;border-radius:999px}
@@ -172,9 +175,7 @@
     <div class="grid">
 
       <a href="https://kudlazbrna.netlify.app/" target="_blank" rel="noopener noreferrer" class="card featured">
-        <div class="card-media">
-          <iframe src="https://kudlazbrna.netlify.app/" loading="lazy" sandbox="allow-same-origin" title="Náhled kudlazbrna.netlify.app"></iframe>
-        </div>
+        <div class="card-media"><div class="placeholder brna">Kudla z Brna<small>kudlazbrna.netlify.app</small></div></div>
         <div class="card-body">
           <div class="card-tags">
             <span class="tag live">● Živé · klient</span>
@@ -191,9 +192,7 @@
       </a>
 
       <a href="https://visionary-cannoli-ad718b.netlify.app/" target="_blank" rel="noopener noreferrer" class="card featured">
-        <div class="card-media">
-          <iframe src="https://visionary-cannoli-ad718b.netlify.app/" loading="lazy" sandbox="allow-same-origin" title="Náhled RealityX"></iframe>
-        </div>
+        <div class="card-media"><div class="placeholder reality">RealityX<small>AI · AVM · BankID · ČNB sazby</small></div></div>
         <div class="card-body">
           <div class="card-tags">
             <span class="tag demo">● Demo · vlastní produkt</span>
@@ -212,7 +211,7 @@
       </a>
 
       <div class="card" style="cursor:default">
-        <div class="card-media"><div class="placeholder cream">Kudli Café</div></div>
+        <div class="card-media"><div class="placeholder cream">Kudli Café<small>krémové demo · šablona gastro</small></div></div>
         <div class="card-body">
           <div class="card-tags">
             <span class="tag demo">● Demo · gastronomie</span>
@@ -229,7 +228,7 @@
       </div>
 
       <div class="card" style="cursor:default">
-        <div class="card-media"><div class="placeholder">Filmotéka</div></div>
+        <div class="card-media"><div class="placeholder film">Filmotéka<small>AV Signal Chain analýza</small></div></div>
         <div class="card-body">
           <div class="card-tags">
             <span class="tag demo">● Vlastní projekt</span>
