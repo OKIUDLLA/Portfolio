@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kudli.marketing — moderní weby pro vaše podnikání</title>
+<meta name="description" content="Tvorba moderních firemních webů pro malé a střední firmy. Realizace: Kudla z Brna, RealityX a další.">
+<meta name="author" content="Kudli.marketing">
+<meta property="og:title" content="Kudli.marketing — moderní weby">
+<meta property="og:description" content="Moderní firemní weby pro malé a střední firmy v ČR.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0A0A0A;
+    --white:#FFFFFF;
+    --cream:#F5EFE0;
+    --grey-50:#FAFAFA;
+    --grey-100:#F5F5F5;
+    --grey-300:#D4D4D4;
+    --grey-500:#737373;
+    --grey-700:#525252;
+    --grey-900:#171717;
+    --accent:#0A0A0A;
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:'Inter',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+    color:var(--black);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-weight:800;letter-spacing:-0.02em;line-height:1.1;margin:0 0 16px}
+  h1{font-size:clamp(40px,7vw,80px)}
+  h2{font-size:clamp(28px,4vw,44px)}
+  h3{font-size:22px;letter-spacing:-0.01em}
+  p{margin:0 0 12px}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--grey-700);max-width:680px}
+
+  /* NAV */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--grey-100)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:var(--maxw);margin:0 auto}
+  .brand{font-weight:800;font-size:20px;letter-spacing:-0.01em;text-decoration:none}
+  .brand span{font-weight:400;color:var(--grey-500)}
+  .nav a.cta{background:var(--black);color:var(--white);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+  .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+  .nav ul a{text-decoration:none;font-size:14px;color:var(--grey-700)}
+  .nav ul a:hover{color:var(--black)}
+  @media (max-width:720px){.nav ul li.hide-sm{display:none}}
+
+  /* HERO */
+  .hero{padding:80px 0 60px;background:var(--cream)}
+  .hero .eyebrow{display:inline-block;background:var(--white);color:var(--grey-700);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;margin-bottom:20px}
+  .hero h1 .accent{background:linear-gradient(120deg,#0A0A0A 0%,#525252 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:36px;color:var(--grey-700);font-size:14px}
+  .hero-meta strong{color:var(--black)}
+  .hero-cta{display:inline-flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px;font-size:15px;transition:transform .15s ease}
+  .btn-primary{background:var(--black);color:var(--white)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--black);border:1.5px solid var(--black)}
+
+  /* SECTION */
+  section{padding:88px 0}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+  .section-head .eyebrow{font-size:13px;font-weight:600;color:var(--grey-500);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+
+  /* PORTFOLIO */
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+  .card{
+    grid-column:span 6;background:var(--white);border:1px solid var(--grey-100);
+    border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;text-decoration:none;color:inherit;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 16px 40px -16px rgba(10,10,10,.18);border-color:var(--grey-300)}
+  .card.featured{grid-column:span 12}
+  .card-media{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--grey-100)}
+  .card-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;transform:scale(.5);transform-origin:0 0;width:200%;height:200%}
+  .card-media .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0F6F5E 0%,#0A0A0A 100%);color:#fff;font-weight:800;font-size:42px;letter-spacing:-.02em}
+  .card-media .placeholder.cream{background:linear-gradient(135deg,#F5EFE0 0%,#E8DFC8 100%);color:#0A0A0A}
+  .card-body{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .card-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+  .tag{font-size:12px;font-weight:600;color:var(--grey-700);background:var(--grey-100);padding:5px 10px;border-radius:999px}
+  .tag.live{background:var(--black);color:var(--white)}
+  .tag.demo{background:var(--cream);color:var(--black)}
+  .card h3{margin:0}
+  .card p{color:var(--grey-700);font-size:15px;margin:0}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:16px;border-top:1px solid var(--grey-100);font-size:14px}
+  .card-foot .url{color:var(--grey-500);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%}
+  .card-foot .arrow{font-weight:600;display:inline-flex;align-items:center;gap:6px;transition:transform .2s ease}
+  .card:hover .arrow{transform:translateX(4px)}
+  @media (max-width:880px){.card{grid-column:span 12}}
+
+  /* SERVICES */
+  .services{background:var(--grey-50)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc{background:var(--white);border:1px solid var(--grey-100);border-radius:var(--radius);padding:32px}
+  .svc h3{margin:0 0 8px}
+  .svc .price{font-size:14px;color:var(--grey-500);margin-bottom:16px;font-weight:500}
+  .svc ul{margin:0;padding-left:18px;color:var(--grey-700);font-size:14px}
+  .svc ul li{margin-bottom:6px}
+  .svc.highlight{background:var(--cream);border-color:var(--cream)}
+  .svc.highlight .badge{display:inline-block;background:var(--black);color:var(--white);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+  @media (max-width:880px){.svc-grid{grid-template-columns:1fr}}
+
+  /* CONTACT */
+  .contact{background:var(--black);color:var(--white)}
+  .contact h2{color:#fff}
+  .contact .lead{color:rgba(255,255,255,.7)}
+  .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+  .contact-info a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;padding:8px 0;font-weight:500}
+  .contact-info a:hover{color:var(--cream)}
+  .contact-info .label{color:rgba(255,255,255,.5);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-top:20px}
+  .contact-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:32px}
+  .contact-card h3{color:#fff;margin-bottom:8px}
+  .contact-card p{color:rgba(255,255,255,.7);font-size:14px}
+  @media (max-width:880px){.contact-grid{grid-template-columns:1fr;gap:24px}}
+
+  /* FOOTER */
+  footer{padding:32px 0;border-top:1px solid var(--grey-100);font-size:13px;color:var(--grey-500)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">Kudli<span>.marketing</span></a>
+    <ul>
+      <li><a href="#prace">Práce</a></li>
+      <li class="hide-sm"><a href="#sluzby">Služby</a></li>
+      <li class="hide-sm"><a href="#kontakt">Kontakt</a></li>
+      <li><a href="#kontakt" class="cta">Napsat</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Tvorba moderních webů · Česká republika</span>
+    <h1>Moderní weby pro <span class="accent">vaše podnikání.</span></h1>
+    <p class="lead">Stavím weby pro malé a střední firmy — od analýzy a návrhu přes vývoj až po nasazení a správu. Bez šablon, bez balastu, bez korporátních frází.</p>
+    <div class="hero-cta">
+      <a href="#prace" class="btn btn-primary">Podívat se na práci →</a>
+      <a href="#kontakt" class="btn btn-ghost">Mám projekt</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>Sídlo:</strong> Brno, ČR</div>
+      <div><strong>Realizace od:</strong> 15 000 Kč</div>
+      <div><strong>Dodání:</strong> 10 dní – 6 týdnů</div>
+    </div>
+  </div>
+</header>
+
+<section id="prace">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Vybrané realizace</div>
+        <h2>Co jsem stavěl</h2>
+      </div>
+      <p class="lead" style="margin:0;max-width:420px">Mix reálných klientských projektů a vlastních produktových dem, na kterých si zkouším nové věci.</p>
+    </div>
+
+    <div class="grid">
+
+      <a href="https://kudlazbrna.netlify.app/" target="_blank" rel="noopener noreferrer" class="card featured">
+        <div class="card-media">
+          <iframe src="https://kudlazbrna.netlify.app/" loading="lazy" sandbox="allow-same-origin" title="Náhled kudlazbrna.netlify.app"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag live">● Živé · klient</span>
+            <span class="tag">Hudba · muzikant</span>
+            <span class="tag">Vlastní CMS</span>
+          </div>
+          <h3>Kudla z Brna</h3>
+          <p>Web pro brněnského muzikanta s vlastním administračním panelem — klient sám edituje bio, kontakty a sociální sítě přes formulář, publikuje jedním kliknutím přes Netlify auto-deploy.</p>
+          <div class="card-foot">
+            <span class="url">kudlazbrna.netlify.app</span>
+            <span class="arrow">Otevřít náhled →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://visionary-cannoli-ad718b.netlify.app/" target="_blank" rel="noopener noreferrer" class="card featured">
+        <div class="card-media">
+          <iframe src="https://visionary-cannoli-ad718b.netlify.app/" loading="lazy" sandbox="allow-same-origin" title="Náhled RealityX"></iframe>
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag demo">● Demo · vlastní produkt</span>
+            <span class="tag">AI vyhledávání</span>
+            <span class="tag">AVM</span>
+            <span class="tag">BankID</span>
+            <span class="tag">Hypoteční kalkulačka</span>
+          </div>
+          <h3>RealityX</h3>
+          <p>Moderní realitní platforma — „reality bez nečitelných inzerátů, bez skrytých provizí a bez ztraceného víkendu". AI vyhledávání v přirozeném jazyce, automatické ocenění AVM, BankID ověření majitelů a kalkulačka hypoték napojená na živé sazby ČNB.</p>
+          <div class="card-foot">
+            <span class="url">visionary-cannoli-ad718b.netlify.app</span>
+            <span class="arrow">Otevřít náhled →</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="card" style="cursor:default">
+        <div class="card-media"><div class="placeholder cream">Kudli Café</div></div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag demo">● Demo · gastronomie</span>
+            <span class="tag">Branding</span>
+            <span class="tag">One-page</span>
+          </div>
+          <h3>Kudli Café</h3>
+          <p>Demo kavárny — ukázka „takto bude vypadat váš web". Krémový hero, velké logo, čistá typografie, mobile-first. Šablona pro gastronomické provozy v rámci balíčku STANDARD.</p>
+          <div class="card-foot">
+            <span class="url">připravujeme veřejnou URL</span>
+            <span class="arrow" style="color:var(--grey-500)">v přípravě</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="cursor:default">
+        <div class="card-media"><div class="placeholder">Filmotéka</div></div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag demo">● Vlastní projekt</span>
+            <span class="tag">Filmová databáze</span>
+            <span class="tag">AV Signal Chain</span>
+          </div>
+          <h3>Kudli.filmotéka</h3>
+          <p>Filmová databáze s unikátní AV Signal Chain analýzou — funkcí, kterou nemá Letterboxd, JustWatch ani ČSFD. Statistický dashboard, embed traileru, filmový deník.</p>
+          <div class="card-foot">
+            <span class="url">připravujeme veřejnou URL</span>
+            <span class="arrow" style="color:var(--grey-500)">v přípravě</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="sluzby" class="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Balíčky</div>
+        <h2>Co umím postavit</h2>
+      </div>
+      <p class="lead" style="margin:0;max-width:420px">Tři balíčky pro nejčastější scénáře. V ceně 2 kola revizí, 3 měsíce záruka, zdrojový kód patří vám.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc">
+        <h3>START</h3>
+        <div class="price">od 15 000 Kč · dodání do 10 dní</div>
+        <ul>
+          <li>One-page web (hero, služby, reference, kontakt)</li>
+          <li>Responzivní, mobile-first</li>
+          <li>Základní SEO, Google Analytics</li>
+          <li>Pro živnostníky a drobné provozovny</li>
+        </ul>
+      </div>
+      <div class="svc highlight">
+        <span class="badge">Nejčastější</span>
+        <h3>STANDARD</h3>
+        <div class="price">od 29 000 Kč · dodání do 3 týdnů</div>
+        <ul>
+          <li>Vícestránkový web (až 6 sekcí)</li>
+          <li>Individuální design podle značky</li>
+          <li>Copy review, SEO on-page</li>
+          <li>Kontaktní formulář, mapa, Google Business</li>
+          <li>1 měsíc technické podpory zdarma</li>
+        </ul>
+      </div>
+      <div class="svc">
+        <h3>PREMIUM</h3>
+        <div class="price">od 49 000 Kč · dodání 4–6 týdnů</div>
+        <ul>
+          <li>Rozsáhlejší web / mikrosite / e-shop lite</li>
+          <li>Copywriting na klíč</li>
+          <li>Pokročilé SEO, Google Ads setup</li>
+          <li>3 měsíce správy zdarma</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:32px">
+      <div>
+        <div class="eyebrow" style="color:rgba(255,255,255,.5)">Pojďme to probrat</div>
+        <h2>Máte projekt? Napište mi.</h2>
+        <p class="lead">První konzultace zdarma. Ozvu se obvykle do 24 hodin.</p>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="label">E-mail</div>
+        <a href="mailto:o.kudlicka@gmail.com">o.kudlicka@gmail.com</a>
+        <div class="label">Telefon</div>
+        <a href="tel:+420608941687">+420 608 941 687</a>
+        <div class="label">Sídlo</div>
+        <div style="color:rgba(255,255,255,.85)">Hubrova 2263/7, 628 00 Brno-Líšeň<br>IČO 07271751</div>
+      </div>
+      <div class="contact-card">
+        <h3>Jak to obvykle běží</h3>
+        <p style="margin-bottom:14px"><strong style="color:#fff">1. Krátký rozhovor</strong> — 20 minut telefon nebo Google Meet, řekneme si, co potřebujete.</p>
+        <p style="margin-bottom:14px"><strong style="color:#fff">2. Nabídka</strong> — písemná, konkrétní, do 2 dnů. Žádné překvapení v ceně.</p>
+        <p style="margin-bottom:14px"><strong style="color:#fff">3. Záloha 50 %</strong> — pak začnu stavět. Druhá polovina až po předání hotového webu.</p>
+        <p><strong style="color:#fff">4. Předání</strong> — web na vaší doméně + přístupy. Záruka 3 měsíce zdarma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Ondřej Kudlička · <strong>Kudli.marketing</strong> · IČO 07271751</div>
+    <div>Postaveno s ❤︎ v Brně</div>
+  </div>
+</footer>
+
+</body>
+</html>
