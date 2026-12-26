@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ondřej Kudlička – portfolio</title>
+<meta name="description" content="Automatizace, aplikace a weby postavené s AI. Projekty s videi, praxe a kontakt. Ondřej Kudlička, Brno.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Ondřej Kudlička – portfolio"><meta property="og:description" content="Automatizace, aplikace a weby postavené s AI."><meta property="og:type" content="website"><meta property="og:image" content="https://okiudlla.github.io/Portfolio/ondrej-kudlicka/og.jpg"><meta property="og:url" content="https://okiudlla.github.io/Portfolio/ondrej-kudlicka/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b8201c'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EOK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151213);--soft:light-dark(#f5f2f1,#1f1a1b);--ink:light-dark(#1a1516,#f5efee);--mut:light-dark(#5d5354,#b8adad);--line:light-dark(#ddd6d5,#3a3233);--red:#b8201c;--link:light-dark(#a81a17,#ff9186)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",Arial,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:clamp(27px,3.1vw,38px)}p{margin:0;max-width:62ch}a{color:var(--link)}img,video{display:block;width:100%;height:auto}button{font:inherit;color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}section{padding-block:clamp(48px,6.5vw,96px)}.lead{font-size:20px;margin-top:16px}
+:is(a,button):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}nav .w{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto}nav b{margin-right:auto;white-space:nowrap}nav a{color:var(--ink);text-decoration:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;font-size:16px}nav a:hover{text-decoration:underline}
+@supports(animation-timeline:scroll()){nav::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:100%;background:var(--red);transform-origin:0 0;animation:prog linear both;animation-timeline:scroll()}}@keyframes prog{from{transform:scaleX(0)}}
+@media(max-width:620px){nav b{display:none}nav .w{justify-content:space-between;gap:10px}}
+header{background:var(--red);color:#fff;overflow:hidden}header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,4vw,64px);align-items:center;padding-block:clamp(36px,4.6vw,72px)}
+h1{font-size:clamp(38px,5vw,52px)}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta a{min-height:48px;padding:0 22px;display:inline-flex;align-items:center;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff;transition:transform .2s}.cta a:first-child{background:#fff;color:#a01613}.cta a:hover{transform:translateY(-2px)}
+.mach{background:#fff;color:#1a1516;border-radius:14px;padding:18px;box-shadow:0 26px 50px -24px #0009}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{min-height:44px;padding:0 15px;border:1px solid #cfc6c5;border-radius:22px;background:#fff;cursor:pointer;font-weight:500;font-size:16px}.tabs [aria-pressed=true]{background:#1a1516;color:#fff;border-color:#1a1516}.tabs #hold{margin-left:auto;width:44px;padding:0}
+.stage{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:18px;margin-top:16px;height:268px}
+.paper{position:relative;overflow:hidden;background:#fbf6ea;border-radius:4px;padding:18px 16px;font-size:15px;line-height:1.5;transform:rotate(-1.6deg);box-shadow:0 8px 18px -10px #0008;white-space:pre-line}.paper.hand{font:600 25px/1.25 Caveat,cursive;color:#223a7a;background:repeating-linear-gradient(#fbf6ea 0 30px,#cddbea 31px)}
+.paper::after{content:"";position:absolute;inset:0 0 auto;height:56px;background:linear-gradient(#b8201c00,#b8201c44);border-bottom:3px solid var(--red);transform:translateY(-70px)}
+.data{display:flex;flex-direction:column;gap:8px}.row{border:1px solid #ddd6d5;border-radius:8px;padding:7px 11px;font-size:16px;line-height:1.3;font-weight:700}.row small{display:block;font-size:13px;font-weight:400;color:#5d5354}.row.q{border-color:#c98a00;background:#fff6dc}
+.msg{margin-top:auto;background:#1a1516;color:#fff;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.35}.cap{font-size:14px;color:#5d5354;margin-top:14px}
+.run .paper::after{animation:scan 1.9s .3s ease-in-out both}.run .row{animation:pop .45s both cubic-bezier(.2,1.3,.4,1);animation-delay:calc(.7s + var(--i)*.42s)}.run .msg{animation:pop .5s 2.7s both cubic-bezier(.2,1.3,.4,1)}
+@keyframes scan{from{transform:translateY(-60px)}to{transform:translateY(300px)}}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@media(max-width:860px){header .w{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.mach{padding:14px}.stage{gap:12px;height:290px}.paper{padding:14px 11px;font-size:14px}.tabs button{padding:0 12px}}
+</style>
+<nav><div class="w"><b>Ondřej Kudlička</b><a href="#prinos">Co nabízím</a><a href="#projekty">Projekty</a><a href="#praxe">Praxe</a><a href="#kontakt">Kontakt</a></div></nav>
+<header><div class="w"><div>
+<h1>Ruční práci měním na automatickou</h1>
+<p class="lead">Jmenuju se Ondřej Kudlička, jsem z Brna. Osm let pracuju v gastronomii, dva roky jsem vedl kuchyni s dvaceti lidmi. S pomocí AI stavím nástroje, které lidem šetří čas.</p>
+<div class="cta"><a href="#kontakt">Domluvit schůzku</a><a href="#projekty">Prohlédnout projekty</a></div></div>
+<div class="mach"><div class="tabs"><button type="button" id="t0" aria-pressed="true">Faktura</button><button type="button" id="t1" aria-pressed="false">Sešit</button><button type="button" id="t2" aria-pressed="false">E-mail</button><button type="button" id="hold" aria-label="Zastavit střídání">❚❚</button></div>
+<div class="stage" id="stage"><div class="paper">Zelenina Novák
+Faktura č. 1187
+
+Brambory 60 kg
+Cibule 25 kg
+
+K úhradě 4 850 Kč
+Splatnost 28. 12.</div><div class="data"><div class="row"><small>Dodavatel</small>Zelenina Novák</div><div class="row"><small>Částka</small>4 850 Kč</div><div class="row"><small>Splatnost</small>28. 12.</div><div class="msg">Zbývají 2 dny. Připravit platbu?</div></div></div>
+<p class="cap">Ukázka principu, údaje jsou smyšlené.</p></div></div></header>
+
+<style>
+.of{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}.of a{background:var(--bg);color:var(--ink);text-decoration:none;padding:24px 22px 20px;display:flex;flex-direction:column;gap:10px;transition:background .25s,color .25s}.of a:hover{background:var(--red);color:#fff}
+.of svg{width:56px;height:56px;stroke:var(--link);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.of a:hover svg{stroke:#fff}.of b{font:800 21px/1.15 "Red Hat Display",Arial,sans-serif}.of span{font-size:16px;line-height:1.45}.of i{font-style:normal;font-weight:700;margin-top:auto;padding-top:8px;font-size:16px;text-decoration:underline}
+.m1{animation:m1 3.2s infinite}@keyframes m1{0%,15%{stroke-dashoffset:26}55%,100%{stroke-dashoffset:0}}.m2{transform-origin:28px 30px;animation:m2 4s linear infinite}@keyframes m2{to{transform:rotate(360deg)}}.m3{transform-origin:28px 50px;animation:m3 3.2s ease-in-out infinite}@keyframes m3{0%,20%,100%{transform:scaleY(.55)}60%,80%{transform:scaleY(1)}}.m4{animation:m4 2.6s infinite}@keyframes m4{0%,30%{opacity:.15}60%,100%{opacity:1}}
+@media(max-width:960px){.of{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.of{grid-template-columns:minmax(0,1fr)}.of a{padding:20px 18px}}
+</style>
+<section id="prinos"><div class="w"><h2>S čím firmě pomůžu</h2><div class="of">
+<a href="#recepty"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 6h22l10 10v34H12zM34 6v10h10"/><path class="m1" stroke-dasharray="26" d="M19 26h18"/><path class="m1" stroke-dasharray="26" style="animation-delay:.25s" d="M19 34h18"/><path class="m1" stroke-dasharray="26" style="animation-delay:.5s" d="M19 42h12"/></svg><b>Papíry do systému</b><span>Přepis fotek, faktur a sešitů do dat. Nejasná místa zkontroluje člověk.</span><i>Receptury ze sešitů</i></a>
+<a href="#rodice"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="30" r="20"/><path d="M28 30l8 5"/><path class="m2" d="M28 30V16"/><path d="M10 8 5 13M46 8l5 5"/></svg><b>Pravidelné kontroly</b><span>Úloha sama projde data a ozve se, když něco nesedí.</span><i>Průvodce rodičů</i></a>
+<a href="#jidelak"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 50h44"/><path d="M11 50V34h8v16"/><path class="m3" d="M24 50V20h8v30"/><path d="M37 50V12h8v38"/></svg><b>Nástroje na míru</b><span>Malá aplikace nebo kalkulačka místo složitého Excelu.</span><i>Jídelák</i></a>
+<a href="#praxe"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="18" cy="20" r="8"/><path d="M4 48c0-9 6-14 14-14s14 5 14 14"/><path class="m4" d="M34 6h16v14H42l-5 5v-5h-3z"/></svg><b>Zavedení mezi lidi</b><span>Vedl jsem tým a prodával u zákazníků. Nový postup vysvětlím i lidem mimo IT.</span><i>Moje praxe</i></a></div></div></section>
+
+<style>
+.p{padding-block:clamp(44px,6vw,88px);border-top:1px solid var(--line);scroll-margin-top:56px}.p:nth-child(even){background:var(--soft)}
+.sp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center}.wide{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.wide.r{grid-template-columns:minmax(0,1fr) minmax(0,1.75fr)}
+dl{margin:22px 0 0;display:grid;gap:12px;font-size:16px}dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding-top:11px}dt{color:var(--mut)}dd{margin:0}
+.go{margin-top:20px;font-weight:700}.go a{margin-right:18px;display:inline-block;padding-block:6px}.nt{font-size:15px;color:var(--mut);margin-top:16px}
+.v{position:relative}.v button.pl{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:0;background:#1a1516d9;color:#fff;cursor:pointer;font-size:14px;z-index:2;transition:opacity .25s}.v button.on{opacity:.4}.v button.on:is(:hover,:focus-visible){opacity:1}
+.br{border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 24px 50px -28px #0009}.br::before{content:"";display:block;height:22px;background:radial-gradient(circle at 14px 50%,#c9c0bf 3.5px,#0000 4px),radial-gradient(circle at 27px 50%,#c9c0bf 3.5px,#0000 4px),radial-gradient(circle at 40px 50%,#c9c0bf 3.5px,#0000 4px),#efebea}
+.ph{border-radius:30px;overflow:hidden;border:7px solid #1a1516;background:#1a1516;box-shadow:0 24px 50px -26px #000a}.ph :is(img,video){border-radius:23px}
+.duo{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:20px;align-items:center;max-width:540px;margin-inline:auto;width:100%}
+.zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%;text-align:left}.zoom>*{transition:transform .35s}.zoom:hover>*{transform:translateY(-4px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.up{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@keyframes up{from{transform:translateY(70px) scale(.96)}}
+dialog{border:0;padding:0;background:#0000;max-width:min(1200px,96vw);max-height:94vh}dialog::backdrop{background:#120d0ee6}dialog img{max-height:86vh;width:auto;max-width:100%;margin:auto;border-radius:8px}dialog button{display:block;margin:0 0 10px auto;min-height:44px;padding:0 18px;border-radius:22px;border:0;background:#fff;color:#1a1516;font-weight:700;cursor:pointer}
+@media(max-width:860px){.sp,.wide,.wide.r{grid-template-columns:minmax(0,1fr)}.wide.r>.up{order:-1}.duo{gap:14px}}
+</style>
+<main id="projekty"><section style="padding-block:clamp(20px,3vw,40px)"><div class="w"><h2>Projekty</h2><p class="lead">Videa ukazují skutečné aplikace v chodu.</p></div></section>
+
+<article class="p" id="recepty"><div class="w sp"><div><h3>Receptury ze sešitů</h3><p class="lead">Ručně psané receptury z kuchyně v aplikaci, kterou si kuchař přepne do češtiny, angličtiny, maďarštiny nebo ukrajinštiny.</p><dl><div><dt>Co řeší</dt><dd>Každý čte recept svým jazykem, přepočítá množství a spustí minutky přímo z postupu.</dd></div><div><dt>Moje práce</dt><dd>focení sešitů, pravidla přepisu, odborná kontrola</dd></div><div><dt>Kontrola</dt><dd>AI nejasná místa nedomýšlí, vypíše je k ověření.</dd></div><div><dt>Stav</dt><dd>přes 150 záznamů, další sešity čekají, překlady ještě zkontrolují rodilí mluvčí</dd></div></dl><p class="nt">Ve videu je ukázkový recept. Skutečné receptury patří podniku.</p></div>
+<div class="duo up"><div class="v ph"><video muted loop playsinline preload="none" poster="clips/recepty.jpg" src="clips/recepty.mp4" width="560" height="1212" aria-label="Přepočet receptu a přepnutí do ukrajinštiny"></video></div><button type="button" class="zoom" data-z="img/recepty-3.jpg"><div class="ph"><img loading="lazy" src="img/recepty-3.jpg" width="600" height="1060" alt="Recept v ukrajinštině"></div></button></div></div></article>
+
+<article class="p" id="rodice"><div class="w sp"><div class="duo up"><div class="v ph"><video muted loop playsinline preload="none" poster="clips/rodice.jpg" src="clips/rodice.mp4" width="560" height="1212" aria-label="Zápis v deníku a jeho zobrazení"></video></div><button type="button" class="zoom" data-z="img/rodice-3.jpg"><div class="ph"><img loading="lazy" src="img/rodice-3.jpg" width="600" height="1385" alt="Růstový graf"></div></button></div>
+<div><h3>Průvodce rodičů</h3><p class="lead">Společný deník miminka pro oba rodiče, který si sám hlídá, jestli je podle zápisů všechno v pořádku.</p><dl><div><dt>Co řeší</dt><dd>Naplánovaná úloha každou hodinu zkontroluje zápisy a upozorní zprávou, e-mailem nebo v kalendáři.</dd></div><div><dt>Moje práce</dt><dd>zadání funkcí, pravidla upozornění, zkoušení v každodenním provozu</dd></div><div><dt>Kontrola</dt><dd>přes 8 500 automatických kontrol</dd></div><div><dt>Stav</dt><dd>používá se, verze 0.75, soukromá aplikace</dd></div></dl><p class="nt">Jméno i údaje ve videu jsou smyšlené.</p></div></div></article>
+
+<article class="p" id="kanalos"><div class="w sp wide"><div class="up"><div class="v br"><video muted loop playsinline preload="none" poster="clips/kanalos.jpg" src="clips/kanalos.mp4" width="1120" height="700" aria-label="Průchod webem KanálOS"></video></div></div>
+<div><h3>KanálOS</h3><p class="lead">15 českých skillů, které z Claude udělají pomocníka pro YouTube kanál, od nápadu po popisek.</p><dl><div><dt>Co řeší</dt><dd>Tvůrce nemusí AI pokaždé vysvětlovat svůj styl. Všechny skilly čtou jeden soubor s pravidly.</dd></div><div><dt>Moje práce</dt><dd>návrh postupu, zadání skillů, zkoušení na skutečných datech</dd></div><div><dt>Technika</dt><dd>plugin pro Claude Code, Python, ffmpeg</dd></div><div><dt>Stav</dt><dd>hotové a zdarma, licence MIT</dd></div></dl><p class="go"><a href="https://github.com/OKIUDLLA/kanalos">Kód na GitHubu</a><a href="https://www.kudlimarketing.cz/kanalos">Web projektu</a></p></div></div></article>
+
+<article class="p" id="jidelak"><div class="w sp wide r"><div><h3>Jídelák</h3><p class="lead">Systém pro jídelny a restaurace: receptury, plán jídelníčku, nákup a náklady na jednom místě.</p><dl><div><dt>Co řeší</dt><dd>Nahrazuje plánování v hlavě a normy v Excelu. Ve videu sám sestaví týdenní lístek i s náklady.</dd></div><div><dt>Moje práce</dt><dd>zadání podle praxe z kuchyně, kontrola receptur a výpočtů</dd></div><div><dt>Technika</dt><dd>Next.js, NestJS, PostgreSQL, Claude API</dd></div><div><dt>Stav</dt><dd>rozsáhlý prototyp, veřejně zatím neběží, předvedu osobně</dd></div></dl><p class="nt">Ukázkový provoz s ukázkovými daty.</p></div>
+<div class="up"><div class="v br"><video muted loop playsinline preload="none" poster="clips/jidelak.jpg" src="clips/jidelak.mp4" width="1120" height="700" aria-label="Sestavení týdenního lístku"></video></div><div class="pair"><button type="button" class="zoom" data-z="img/jidelak-1.jpg"><div class="br"><img loading="lazy" src="img/jidelak-1.jpg" width="1200" height="750" alt="Přehled nákladů"></div></button><button type="button" class="zoom" data-z="img/jidelak-3.jpg"><div class="br"><img loading="lazy" src="img/jidelak-3.jpg" width="1200" height="750" alt="Katalog receptur s cenou porce"></div></button></div></div></div></article>
+
+<article class="p" id="gastroscan"><div class="w sp wide"><div class="up"><div class="v br"><video muted loop playsinline preload="none" poster="clips/gastroscan.jpg" src="clips/gastroscan.mp4" width="1120" height="700" aria-label="Průchod webem Gastro Scan"></video></div></div>
+<div><h3>Gastro Scan</h3><p class="lead">Z faktur spočítá marži každého jídla a navrhne konkrétní změny cen a porcí.</p><dl><div><dt>Co řeší</dt><dd>Majitel vidí, na kterém jídle vydělává a na kterém prodělává.</dd></div><div><dt>Moje práce</dt><dd>nápad, metodika kalkulací, obsah zprávy, ceník a texty</dd></div><div><dt>Výstup</dt><dd>zpráva na 13 stran, dostupná je smyšlená ukázka</dd></div><div><dt>Stav</dt><dd>web běží, služba se rozjíždí</dd></div></dl><p class="go"><a href="https://gastroscan.netlify.app/ukazka/report_ukazka.pdf">Ukázková zpráva (PDF)</a><a href="https://gastroscan.netlify.app/">Otevřít web</a></p></div></div></article>
+
+<article class="p" id="jistybyt"><div class="w sp wide r"><div><h3>Jistybyt</h3><p class="lead">Realitní web, kde se hledá běžnou větou místo vyplňování filtrů.</p><dl><div><dt>Co řeší</dt><dd>Z věty „byt 3+1 v Brně do 7 milionů“ si web sám nastaví filtry.</dd></div><div><dt>Moje práce</dt><dd>koncept, zadání funkcí, zkoušení</dd></div><div><dt>Stav</dt><dd>beta provoz s ukázkovými inzeráty</dd></div></dl><p class="go"><a href="https://jistybyt.cz/">Otevřít web</a></p><p class="nt">Čekání na výsledek je ve videu zkrácené.</p></div>
+<div class="up"><div class="v br"><video muted loop playsinline preload="none" poster="clips/jistybyt.jpg" src="clips/jistybyt.mp4" width="1120" height="700" aria-label="Hledání bytu běžnou větou"></video></div></div></div></article>
+
+<style>.sm{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}.sm h3{font-size:26px;margin:20px 0 6px}.sm .ph{max-width:270px}@media(max-width:760px){.sm{grid-template-columns:minmax(0,1fr)}}</style>
+<article class="p"><div class="w sm"><div><button type="button" class="zoom" data-z="img/johnny.jpg"><div class="br"><img loading="lazy" src="img/johnny.jpg" width="1200" height="750" alt="Web kapely Johnny Čurbes"></div></button><h3>Johnny Čurbes</h3><p>Web přerovské kapely: hudba, koncerty, videa a fotky.</p><p class="go"><a href="https://johnnycurbes.cz/">Otevřít web</a></p></div><div><div class="v ph"><video muted loop playsinline preload="none" poster="clips/kostky.jpg" src="clips/kostky.mp4" width="480" height="960" aria-label="Zapisování bodů v aplikaci Kostky"></video></div><h3>Kostky</h3><p>Počítadlo pro 2 až 8 hráčů, které hlídá pravidla.</p><p class="go"><a href="https://okiudlla.github.io/kostky/">Vyzkoušet</a></p></div></div></article>
+</main>
+
+<style>
+.st{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;position:relative}.st li{position:relative;padding-top:34px}.st li::before{content:"";position:absolute;top:0;left:0;width:18px;height:18px;border-radius:50%;background:var(--red)}.st li:not(:last-child)::after{content:"";position:absolute;top:8px;left:26px;right:-18px;height:2px;background:linear-gradient(90deg,var(--red) 50%,#0000 0) 0/14px 2px;animation:dash 1.1s linear infinite}@keyframes dash{to{background-position:14px 0}}.st b{display:block;font:800 21px/1.2 "Red Hat Display",Arial,sans-serif;margin-bottom:6px}.st span{font-size:16px;color:var(--mut)}
+@media(max-width:860px){.st{grid-template-columns:minmax(0,1fr);gap:22px}.st li{padding:0 0 0 36px}.st li::before{top:3px}.st li:not(:last-child)::after{top:28px;left:8px;right:auto;bottom:-18px;width:2px;height:auto;background:linear-gradient(var(--red) 50%,#0000 0) 0/2px 14px;animation-name:dashv}}@keyframes dashv{to{background-position:0 14px}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,72px)}.two ul{margin:22px 0 0;padding:0;list-style:none}.two li{padding:15px 0;border-top:1px solid var(--line)}.two li b{display:block}.two li span{color:var(--mut)}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="w"><h2>Jak to probíhá</h2><ol class="st"><li><b>Najdu, co zdržuje</b><span>Projdu postup s lidmi, kteří ho dělají.</span></li><li><b>Napíšu pravidla</b><span>Odkud jsou data, co se nesmí domýšlet a co schvaluje člověk.</span></li><li><b>Postavím první verzi</b><span>Kód píše Claude Code, já zadávám a rozhoduju.</span></li><li><b>Vyzkouším v provozu</b><span>Testy, porovnání se zdrojem a opravy podle lidí.</span></li></ol></div></section>
+
+<section id="praxe" style="background:var(--soft)"><div class="w two"><div><h2>Praxe</h2><ul>
+<li><b>Kuchař, Piazza Ristorante, Brno</b><span>od července 2026, předtím 2022 až 2023 jako vedoucí směny</span></li>
+<li><b>Kuchař, U Černého Berana, Zbraslavec</b><span>duben až červen 2026</span></li>
+<li><b>Obchodní zástupce, T-Mobile, Brno</b><span>listopad 2025 až duben 2026, prodej přímo u zákazníků</span></li>
+<li><b>Šéfkuchař, JIP Potraviny, Brno</b><span>listopad 2023 až listopad 2025, tým 20 lidí, plánování provozu, objednávky, denně menu z 12 jídel</span></li>
+<li><b>Kuchař, Equifarm a Gourmet Cafe, Brno</b><span>2018 až 2023, provoz s 500 až 600 menu denně</span></li></ul></div>
+<div><h2>Na rovinu</h2><ul>
+<li><b>Praxe v IT</b><span>Ve firmě zatím žádná. Místo ní ukazuju hotové věci.</span></li>
+<li><b>Programování</b><span>Nejsem programátor. Umím zadat, řídit a zkontrolovat práci AI.</span></li>
+<li><b>Nástroje</b><span>Claude, Claude Code, skilly, pluginy, konektory (MCP), GitHub, Netlify, Notion. Dál se chci naučit n8n.</span></li>
+<li><b>Vzdělání</b><span>Integrovaná střední škola Slavkov u Brna, kuchař/číšník, výuční list 2017. Řidičák skupiny B.</span></li>
+<li><b>Spolupráce</b><span>DPP, zkrácený úvazek, HPP nebo na IČO. V Brně, část práce rád z domova.</span></li></ul></div></div></section>
+
+<style>#kontakt{background:var(--red);color:#fff}#kontakt a{color:#fff}#kontakt .c{display:flex;flex-wrap:wrap;gap:12px 44px;margin:28px 0 24px;font:800 clamp(21px,3.4vw,36px)/1.2 "Red Hat Display",Arial,sans-serif}#kontakt .c a{overflow-wrap:anywhere}</style>
+<section id="kontakt"><div class="w"><h2>Vyzkoušejte mě na malém úkolu</h2><p class="lead">Pošlete mi jednu věc, která vás ve firmě zdržuje. Navrhnu, jak ji zjednodušit, a projekty rád předvedu osobně.</p><div class="c"><a href="mailto:o.kudlicka@gmail.com">o.kudlicka@gmail.com</a><a href="tel:+420608941687">+420 608 941 687</a></div><p><a href="https://github.com/OKIUDLLA">GitHub</a> · <a href="https://www.linkedin.com/in/ondrakudlicka">LinkedIn</a> · Brno</p></div></section>
+<dialog id="dlg" aria-label="Zvětšený snímek"><button type="button" id="dx">Zavřít</button><img id="di" src="data:," alt=""></dialog>
+<script>
+{const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const D=[
+["","Zelenina Novák\nFaktura č. 1187\n\nBrambory 60 kg\nCibule 25 kg\n\nK úhradě 4 850 Kč\nSplatnost 28. 12.",[["Dodavatel","Zelenina Novák"],["Částka","4 850 Kč"],["Splatnost","28. 12."]],"Zbývají 2 dny. Připravit platbu?"],
+["hand","Rajčatová om.\nrajčata 2,5 kg\ncibule 300 g\nbazalka 4? g\nvařit 40 min",[["Rajčata","2,5 kg"],["Cibule","300 g"],["Bazalka, ověřit","40 g?",1]],"Jedno místo je nečitelné. Potvrdí kuchař."],
+["","Dobrý den,\n\nprosím stůl pro 12 lidí v pátek v 18 hodin. Dvě osoby jsou bez lepku.\n\nDěkuji\nJana",[["Rezervace","pátek 18:00"],["Počet hostů","12"],["Poznámka","2× bez lepku"]],"Návrh odpovědi je připravený ke schválení."]];
+let cur=0,held=calm,timer;
+const show=i=>{cur=i;const [c,t,r,m]=D[i],s=$('stage');s.classList.remove('run');
+ s.innerHTML=`<div class="paper ${c}">${t}</div><div class="data">${r.map((x,k)=>`<div class="row ${x[2]?'q':''}" style="--i:${k}"><small>${x[0]}</small>${x[1]}</div>`).join('')}<div class="msg">${m}</div></div>`;
+ void s.offsetWidth;s.classList.add('run');[0,1,2].forEach(k=>$('t'+k).setAttribute('aria-pressed',k===i));clearTimeout(timer);if(!held)timer=setTimeout(()=>show((cur+1)%3),7000)};
+const hold=v=>{held=v;clearTimeout(timer);$('hold').textContent=v?'▶':'❚❚';$('hold').setAttribute('aria-label',v?'Spustit střídání':'Zastavit střídání')};
+[0,1,2].forEach(k=>$('t'+k).addEventListener('click',()=>{hold(true);show(k)}));$('hold').addEventListener('click',()=>{hold(!held);if(!held)show((cur+1)%3)});
+hold(calm);show(0);
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!v.dataset.off&&!calm)v.play().catch(()=>{});else if(!e.isIntersecting)v.pause()}),{threshold:.35});
+document.querySelectorAll('.v').forEach(b=>{const v=b.querySelector('video'),p=document.createElement('button');p.type='button';p.className='pl';b.append(p);
+ const u=()=>{p.textContent=v.paused?'▶':'❚❚';p.classList.toggle('on',!v.paused);p.setAttribute('aria-label',v.paused?'Přehrát video':'Zastavit video')};v.addEventListener('play',u);v.addEventListener('pause',u);u();
+ p.addEventListener('click',()=>{if(v.paused){delete v.dataset.off;v.play().catch(()=>{})}else{v.dataset.off=1;v.pause()}});vio.observe(v)});
+document.querySelectorAll('.zoom').forEach(z=>{z.setAttribute('aria-label','Zvětšit: '+z.querySelector('img').alt);z.addEventListener('click',()=>{$('di').src=z.dataset.z;$('di').alt=z.querySelector('img').alt;$('dlg').showModal()})});
+$('dx').addEventListener('click',()=>$('dlg').close());$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+}
+</script></body></html>
